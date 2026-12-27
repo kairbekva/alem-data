@@ -1,0 +1,847 @@
+{
+ "events": [
+  {
+   "id": 1,
+   "title": {
+    "kk": "Джаз кеші",
+    "ru": "Вечер джаза"
+   },
+   "category": "CONCERT",
+   "city": {
+    "kk": "Алматы",
+    "ru": "Алматы"
+   },
+   "venue": {
+    "kk": "Республика сарайы",
+    "ru": "Дворец Республики"
+   },
+   "inDays": 0,
+   "time": "20:00",
+   "minutes": 120,
+   "price": 6000,
+   "tags": [
+    "jazz"
+   ],
+   "about": {
+    "kk": "Квартет заманауи джаз бен халық әуендерінің өңдеулерін орындайды.",
+    "ru": "Квартет играет современный джаз и обработки народных мелодий."
+   },
+   "lat": 43.24306,
+   "lng": 76.95944,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Palace_of_the_Republic%2C_Almaty_2022.jpg?width=960",
+   "imageCredit": "DS28, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:Palace_of_the_Republic%2C_Almaty_2022.jpg"
+  },
+  {
+   "id": 2,
+   "title": {
+    "kk": "«Абай» операсы",
+    "ru": "Опера «Абай»"
+   },
+   "category": "THEATRE",
+   "city": {
+    "kk": "Астана",
+    "ru": "Астана"
+   },
+   "venue": {
+    "kk": "«Астана Опера» театры",
+    "ru": "Театр «Астана Опера»"
+   },
+   "inDays": 1,
+   "time": "18:30",
+   "minutes": 180,
+   "price": 5000,
+   "tags": [
+    "opera",
+    "classical"
+   ],
+   "about": {
+    "kk": "Ахмет Жұбанов пен Латиф Хамидидің операсы.",
+    "ru": "Опера Ахмета Жубанова и Латифа Хамиди."
+   },
+   "lat": 51.13556,
+   "lng": 71.41083,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0_%D0%9E%D0%BF%D0%B5%D1%80%D0%B0.jpg?width=960",
+   "imageCredit": "Шалкер Гам, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0_%D0%9E%D0%BF%D0%B5%D1%80%D0%B0.jpg"
+  },
+  {
+   "id": 3,
+   "title": {
+    "kk": "Хоккей: Астана мен Қарағанды командалары",
+    "ru": "Хоккей: команды Астаны и Караганды"
+   },
+   "category": "HOCKEY",
+   "city": {
+    "kk": "Астана",
+    "ru": "Астана"
+   },
+   "venue": {
+    "kk": "«Барыс Арена»",
+    "ru": "«Барыс Арена»"
+   },
+   "inDays": 1,
+   "time": "19:00",
+   "minutes": 120,
+   "price": 2500,
+   "tags": [
+    "league"
+   ],
+   "about": {
+    "kk": "Маусымның кезекті ойыны. Есік бір сағат бұрын ашылады.",
+    "ru": "Очередная игра сезона. Двери открываются за час."
+   },
+   "lat": 51.109,
+   "lng": 71.395,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Barys_Arena_2017-09-17.jpg?width=960",
+   "imageCredit": "ChelseaFunNumberOne, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:Barys_Arena_2017-09-17.jpg"
+  },
+  {
+   "id": 4,
+   "title": {
+    "kk": "Балаларға арналған ертегі қойылымы",
+    "ru": "Детский спектакль-сказка"
+   },
+   "category": "THEATRE",
+   "city": {
+    "kk": "Алматы",
+    "ru": "Алматы"
+   },
+   "venue": {
+    "kk": "М. Әуезов атындағы драма театры",
+    "ru": "Драматический театр имени М. Ауэзова"
+   },
+   "inDays": 2,
+   "time": "12:00",
+   "minutes": 60,
+   "price": 2000,
+   "tags": [
+    "family",
+    "comedy"
+   ],
+   "about": {
+    "kk": "Алты жастан асқан балаларға. Ұзақтығы бір сағат.",
+    "ru": "Для детей от шести лет. Длится один час."
+   },
+   "lat": 43.241389,
+   "lng": 76.917778,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alma1095.JPG?width=960",
+   "imageCredit": "Игорь Савин, Public domain",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:Alma1095.JPG"
+  },
+  {
+   "id": 5,
+   "title": {
+    "kk": "Домбыра мен симфониялық оркестр",
+    "ru": "Домбра и симфонический оркестр"
+   },
+   "category": "CONCERT",
+   "city": {
+    "kk": "Астана",
+    "ru": "Астана"
+   },
+   "venue": {
+    "kk": "«Қазақстан» концерт залы",
+    "ru": "Концертный зал «Казахстан»"
+   },
+   "inDays": 2,
+   "time": "19:00",
+   "minutes": 150,
+   "price": 4000,
+   "tags": [
+    "folk",
+    "classical"
+   ],
+   "about": {
+    "kk": "Құрманғазы күйлері оркестрмен бірге.",
+    "ru": "Кюи Курмангазы в сопровождении оркестра."
+   },
+   "lat": 51.122778,
+   "lng": 71.441667,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD_%D0%A6%D0%9A%D0%97_2011_02.jpg?width=960",
+   "imageCredit": "Мазур Владимир, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD_%D0%A6%D0%9A%D0%97_2011_02.jpg"
+  },
+  {
+   "id": 6,
+   "title": {
+    "kk": "Мини-футбол: қала кубогі",
+    "ru": "Мини-футбол: кубок города"
+   },
+   "category": "FOOTBALL",
+   "city": {
+    "kk": "Алматы",
+    "ru": "Алматы"
+   },
+   "venue": {
+    "kk": "«Алматы Арена»",
+    "ru": "«Алматы Арена»"
+   },
+   "inDays": 3,
+   "time": "17:00",
+   "minutes": 120,
+   "price": 0,
+   "tags": [
+    "league"
+   ],
+   "about": {
+    "kk": "Жартылай финалдың екі ойыны. Кіру тегін.",
+    "ru": "Два полуфинальных матча. Вход свободный."
+   },
+   "lat": 43.26306,
+   "lng": 76.81778,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ice_Palace_%22Almaty_Arena%22.jpg?width=960",
+   "imageCredit": "МаратД, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:Ice_Palace_%22Almaty_Arena%22.jpg"
+  },
+  {
+   "id": 7,
+   "title": {
+    "kk": "Дала бояулары: заманауи қазақ суреті",
+    "ru": "Краски степи: современная казахская живопись"
+   },
+   "category": "EXHIBITION",
+   "city": {
+    "kk": "Алматы",
+    "ru": "Алматы"
+   },
+   "venue": {
+    "kk": "Қастеев атындағы өнер музейі",
+    "ru": "Музей искусств имени Кастеева"
+   },
+   "inDays": 3,
+   "time": "10:00",
+   "minutes": 19320,
+   "price": 1500,
+   "tags": [
+    "art",
+    "history"
+   ],
+   "about": {
+    "kk": "Отыз суретшінің жұмысы. Көрме екі аптаға созылады.",
+    "ru": "Работы тридцати художников. Выставка идёт две недели."
+   },
+   "lat": 43.235589,
+   "lng": 76.919499,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rooms_of_State_Museum_of_Arts%2C_Almaty_03.jpg?width=960",
+   "imageCredit": "Davide Mauro, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:Rooms_of_State_Museum_of_Arts%2C_Almaty_03.jpg"
+  },
+  {
+   "id": 8,
+   "title": {
+    "kk": "«Аққу көлі» балеті",
+    "ru": "Балет «Лебединое озеро»"
+   },
+   "category": "THEATRE",
+   "city": {
+    "kk": "Алматы",
+    "ru": "Алматы"
+   },
+   "venue": {
+    "kk": "Абай атындағы опера және балет театры",
+    "ru": "Театр оперы и балета имени Абая"
+   },
+   "inDays": 4,
+   "time": "19:30",
+   "minutes": 140,
+   "price": 7000,
+   "tags": [
+    "ballet",
+    "classical"
+   ],
+   "about": {
+    "kk": "Петр Чайковскийдің балеті.",
+    "ru": "Балет Петра Чайковского."
+   },
+   "lat": 43.249,
+   "lng": 76.9458,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ALA_GATOB_ABAI.JPG?width=960",
+   "imageCredit": "Sofi Kan, CC BY-SA 3.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:ALA_GATOB_ABAI.JPG"
+  },
+  {
+   "id": 9,
+   "title": {
+    "kk": "Рок-топтардың үлкен концерті",
+    "ru": "Большой концерт рок-групп"
+   },
+   "category": "CONCERT",
+   "city": {
+    "kk": "Алматы",
+    "ru": "Алматы"
+   },
+   "venue": {
+    "kk": "«Алматы Арена»",
+    "ru": "«Алматы Арена»"
+   },
+   "inDays": 5,
+   "time": "20:00",
+   "minutes": 150,
+   "price": 8000,
+   "tags": [
+    "rock"
+   ],
+   "about": {
+    "kk": "Бір сахнада бес топ.",
+    "ru": "Пять групп на одной сцене."
+   },
+   "lat": 43.26306,
+   "lng": 76.81778,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ice_Palace_%22Almaty_Arena%22.jpg?width=960",
+   "imageCredit": "МаратД, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:Ice_Palace_%22Almaty_Arena%22.jpg"
+  },
+  {
+   "id": 10,
+   "title": {
+    "kk": "Баскетбол: елорда дербиі",
+    "ru": "Баскетбол: столичное дерби"
+   },
+   "category": "BASKETBALL",
+   "city": {
+    "kk": "Астана",
+    "ru": "Астана"
+   },
+   "venue": {
+    "kk": "«Барыс Арена»",
+    "ru": "«Барыс Арена»"
+   },
+   "inDays": 5,
+   "time": "18:00",
+   "minutes": 120,
+   "price": 2000,
+   "tags": [
+    "league"
+   ],
+   "about": {
+    "kk": "Екі қалалық команданың кездесуі.",
+    "ru": "Встреча двух городских команд."
+   },
+   "lat": 51.109,
+   "lng": 71.395,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Barys_Arena_2017-09-17.jpg?width=960",
+   "imageCredit": "ChelseaFunNumberOne, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:Barys_Arena_2017-09-17.jpg"
+  },
+  {
+   "id": 11,
+   "title": {
+    "kk": "Қысқы тағам фестивалі",
+    "ru": "Зимний фестиваль еды"
+   },
+   "category": "FESTIVAL",
+   "city": {
+    "kk": "Астана",
+    "ru": "Астана"
+   },
+   "venue": {
+    "kk": "Нұржол бульвары",
+    "ru": "Бульвар Нуржол"
+   },
+   "inDays": 6,
+   "time": "11:00",
+   "minutes": 420,
+   "price": 0,
+   "tags": [
+    "food",
+    "family"
+   ],
+   "about": {
+    "kk": "Ұлттық тағамдар, шеберлік сабақтары және балалар алаңы.",
+    "ru": "Национальная кухня, мастер-классы и детская площадка."
+   },
+   "lat": 51.128844,
+   "lng": 71.429764,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Astana-2021-10_-_12.jpg?width=960",
+   "imageCredit": "Vyacheslav Bukharov, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:Astana-2021-10_-_12.jpg"
+  },
+  {
+   "id": 12,
+   "title": {
+    "kk": "Қазақ күресі: қала біріншілігі",
+    "ru": "Казах курес: первенство города"
+   },
+   "category": "FIGHT",
+   "city": {
+    "kk": "Алматы",
+    "ru": "Алматы"
+   },
+   "venue": {
+    "kk": "«Алматы Арена»",
+    "ru": "«Алматы Арена»"
+   },
+   "inDays": 6,
+   "time": "16:00",
+   "minutes": 180,
+   "price": 1000,
+   "tags": [
+    "national"
+   ],
+   "about": {
+    "kk": "Төрт салмақ дәрежесі бойынша белдесулер.",
+    "ru": "Схватки в четырёх весовых категориях."
+   },
+   "lat": 43.26306,
+   "lng": 76.81778,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ice_Palace_%22Almaty_Arena%22.jpg?width=960",
+   "imageCredit": "МаратД, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:Ice_Palace_%22Almaty_Arena%22.jpg"
+  },
+  {
+   "id": 13,
+   "title": {
+    "kk": "Фортепиано кеші: Шопен мен Лист",
+    "ru": "Фортепианный вечер: Шопен и Лист"
+   },
+   "category": "CONCERT",
+   "city": {
+    "kk": "Астана",
+    "ru": "Астана"
+   },
+   "venue": {
+    "kk": "«Қазақстан» концерт залы",
+    "ru": "Концертный зал «Казахстан»"
+   },
+   "inDays": 7,
+   "time": "19:00",
+   "minutes": 120,
+   "price": 3500,
+   "tags": [
+    "classical"
+   ],
+   "about": {
+    "kk": "Жас орындаушылардың жеке бағдарламасы.",
+    "ru": "Сольная программа молодых исполнителей."
+   },
+   "lat": 51.122778,
+   "lng": 71.441667,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD_%D0%A6%D0%9A%D0%97_2011_02.jpg?width=960",
+   "imageCredit": "Мазур Владимир, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD_%D0%A6%D0%9A%D0%97_2011_02.jpg"
+  },
+  {
+   "id": 14,
+   "title": {
+    "kk": "Қысқы жүгіру: 5 және 10 км",
+    "ru": "Зимний забег: 5 и 10 км"
+   },
+   "category": "RUN",
+   "city": {
+    "kk": "Алматы",
+    "ru": "Алматы"
+   },
+   "venue": {
+    "kk": "28 гвардияшы-панфиловшы паркі",
+    "ru": "Парк имени 28 гвардейцев-панфиловцев"
+   },
+   "inDays": 8,
+   "time": "10:00",
+   "minutes": 180,
+   "price": 3000,
+   "tags": [
+    "outdoor"
+   ],
+   "about": {
+    "kk": "Тіркелу старттан бір сағат бұрын жабылады.",
+    "ru": "Регистрация закрывается за час до старта."
+   },
+   "lat": 43.258799,
+   "lng": 76.953692,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%92%D0%BE%D0%B7%D0%BD%D0%B5%D1%81%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%2C_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.jpg?width=960",
+   "imageCredit": "Gulim 8, CC0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%B7%D0%BD%D0%B5%D1%81%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%2C_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.jpg"
+  },
+  {
+   "id": 15,
+   "title": {
+    "kk": "«Қозы Көрпеш пен Баян сұлу»",
+    "ru": "«Козы Корпеш и Баян сулу»"
+   },
+   "category": "THEATRE",
+   "city": {
+    "kk": "Қарағанды",
+    "ru": "Караганда"
+   },
+   "venue": {
+    "kk": "Кеншілер мәдениет сарайы",
+    "ru": "Дворец культуры горняков"
+   },
+   "inDays": 9,
+   "time": "18:30",
+   "minutes": 130,
+   "price": 2500,
+   "tags": [
+    "drama",
+    "history"
+   ],
+   "about": {
+    "kk": "Ғабит Мүсіреповтің трагедиясы.",
+    "ru": "Трагедия Габита Мусрепова."
+   },
+   "lat": 49.809603,
+   "lng": 73.084498,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%93._%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0._%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D1%8B_%D0%B3%D0%BE%D1%80%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%91-%D0%96%D0%B8%D1%80%D0%B0%D1%83_%28%D1%80%D0%B0%D0%BD%D0%B5%D0%B5_%D0%BF%D1%80.%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9%29.jpg?width=960",
+   "imageCredit": "Grin1372Go, CC BY-SA 3.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:%D0%93._%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0._%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D1%8B_%D0%B3%D0%BE%D1%80%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%91-%D0%96%D0%B8%D1%80%D0%B0%D1%83_%28%D1%80%D0%B0%D0%BD%D0%B5%D0%B5_%D0%BF%D1%80.%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9%29.jpg"
+  },
+  {
+   "id": 16,
+   "title": {
+    "kk": "Хоккей: Астана мен Алматы командалары",
+    "ru": "Хоккей: команды Астаны и Алматы"
+   },
+   "category": "HOCKEY",
+   "city": {
+    "kk": "Астана",
+    "ru": "Астана"
+   },
+   "venue": {
+    "kk": "«Барыс Арена»",
+    "ru": "«Барыс Арена»"
+   },
+   "inDays": 10,
+   "time": "19:00",
+   "minutes": 120,
+   "price": 2000,
+   "tags": [
+    "league"
+   ],
+   "about": {
+    "kk": "Маусым ойыны.",
+    "ru": "Игра сезона."
+   },
+   "lat": 51.109,
+   "lng": 71.395,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Barys_Arena_2017-09-17.jpg?width=960",
+   "imageCredit": "ChelseaFunNumberOne, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:Barys_Arena_2017-09-17.jpg"
+  },
+  {
+   "id": 17,
+   "title": {
+    "kk": "Акустикалық поп-кеш",
+    "ru": "Акустический поп-вечер"
+   },
+   "category": "CONCERT",
+   "city": {
+    "kk": "Алматы",
+    "ru": "Алматы"
+   },
+   "venue": {
+    "kk": "Республика сарайы",
+    "ru": "Дворец Республики"
+   },
+   "inDays": 11,
+   "time": "20:00",
+   "minutes": 120,
+   "price": 5000,
+   "tags": [
+    "pop"
+   ],
+   "about": {
+    "kk": "Танымал әндердің акустикалық нұсқасы.",
+    "ru": "Известные песни в акустике."
+   },
+   "lat": 43.24306,
+   "lng": 76.95944,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Palace_of_the_Republic%2C_Almaty_2022.jpg?width=960",
+   "imageCredit": "DS28, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:Palace_of_the_Republic%2C_Almaty_2022.jpg"
+  },
+  {
+   "id": 18,
+   "title": {
+    "kk": "Кітап фестивалі",
+    "ru": "Книжный фестиваль"
+   },
+   "category": "FESTIVAL",
+   "city": {
+    "kk": "Алматы",
+    "ru": "Алматы"
+   },
+   "venue": {
+    "kk": "Ұлттық кітапхана",
+    "ru": "Национальная библиотека"
+   },
+   "inDays": 12,
+   "time": "12:00",
+   "minutes": 360,
+   "price": 0,
+   "tags": [
+    "books",
+    "family"
+   ],
+   "about": {
+    "kk": "Авторлармен кездесу және кітап айырбастау.",
+    "ru": "Встречи с авторами и обмен книгами."
+   },
+   "lat": 43.241342,
+   "lng": 76.943231,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D2%9A%D0%A0_%D2%B0%D0%BB%D1%82%D1%82%D1%8B%D2%9B_%D0%BA%D1%96%D1%82%D0%B0%D0%BF%D1%85%D0%B0%D0%BD%D0%B0%D1%81%D1%8B.jpg?width=960",
+   "imageCredit": "Kabdrashidovyerden, CC0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:%D2%9A%D0%A0_%D2%B0%D0%BB%D1%82%D1%82%D1%8B%D2%9B_%D0%BA%D1%96%D1%82%D0%B0%D0%BF%D1%85%D0%B0%D0%BD%D0%B0%D1%81%D1%8B.jpg"
+  },
+  {
+   "id": 19,
+   "title": {
+    "kk": "Футбол: жолдастық кездесу",
+    "ru": "Футбол: товарищеский матч"
+   },
+   "category": "FOOTBALL",
+   "city": {
+    "kk": "Шымкент",
+    "ru": "Шымкент"
+   },
+   "venue": {
+    "kk": "«Спартак» стадионы",
+    "ru": "Стадион «Спартак»"
+   },
+   "inDays": 13,
+   "time": "18:00",
+   "minutes": 120,
+   "price": 1500,
+   "tags": [
+    "league"
+   ],
+   "about": {
+    "kk": "Маусымаралық ойын.",
+    "ru": "Игра межсезонья."
+   },
+   "lat": 42.31677,
+   "lng": 69.598888,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82%2C_%D1%81%D1%82%D0%B0%D0%B4%D0%B8%D0%BE%D0%BD_%D0%A1%D0%BF%D0%B0%D1%80%D1%82%D0%B0%D0%BA_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83.jpg?width=960",
+   "imageCredit": "Nikolai Bulykin, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82%2C_%D1%81%D1%82%D0%B0%D0%B4%D0%B8%D0%BE%D0%BD_%D0%A1%D0%BF%D0%B0%D1%80%D1%82%D0%B0%D0%BA_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83.jpg"
+  },
+  {
+   "id": 20,
+   "title": {
+    "kk": "Жетіген мен қобыз кеші",
+    "ru": "Вечер жетыгена и кобыза"
+   },
+   "category": "CONCERT",
+   "city": {
+    "kk": "Қарағанды",
+    "ru": "Караганда"
+   },
+   "venue": {
+    "kk": "Кеншілер мәдениет сарайы",
+    "ru": "Дворец культуры горняков"
+   },
+   "inDays": 14,
+   "time": "19:00",
+   "minutes": 120,
+   "price": 2000,
+   "tags": [
+    "folk"
+   ],
+   "about": {
+    "kk": "Көне аспаптар мен халық әндері.",
+    "ru": "Старинные инструменты и народные песни."
+   },
+   "lat": 49.809603,
+   "lng": 73.084498,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%93._%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0._%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D1%8B_%D0%B3%D0%BE%D1%80%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%91-%D0%96%D0%B8%D1%80%D0%B0%D1%83_%28%D1%80%D0%B0%D0%BD%D0%B5%D0%B5_%D0%BF%D1%80.%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9%29.jpg?width=960",
+   "imageCredit": "Grin1372Go, CC BY-SA 3.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:%D0%93._%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0._%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D1%8B_%D0%B3%D0%BE%D1%80%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%91-%D0%96%D0%B8%D1%80%D0%B0%D1%83_%28%D1%80%D0%B0%D0%BD%D0%B5%D0%B5_%D0%BF%D1%80.%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9%29.jpg"
+  },
+  {
+   "id": 21,
+   "title": {
+    "kk": "Сақ алтыны: көне зергерлік өнер",
+    "ru": "Золото саков: древнее ювелирное искусство"
+   },
+   "category": "EXHIBITION",
+   "city": {
+    "kk": "Алматы",
+    "ru": "Алматы"
+   },
+   "venue": {
+    "kk": "Қастеев атындағы өнер музейі",
+    "ru": "Музей искусств имени Кастеева"
+   },
+   "inDays": 16,
+   "time": "10:00",
+   "minutes": 13560,
+   "price": 2000,
+   "tags": [
+    "history",
+    "art"
+   ],
+   "about": {
+    "kk": "Көшірмелер мен қазба материалдары.",
+    "ru": "Копии и материалы раскопок."
+   },
+   "lat": 43.235589,
+   "lng": 76.919499,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rooms_of_State_Museum_of_Arts%2C_Almaty_03.jpg?width=960",
+   "imageCredit": "Davide Mauro, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:Rooms_of_State_Museum_of_Arts%2C_Almaty_03.jpg"
+  },
+  {
+   "id": 22,
+   "title": {
+    "kk": "Бокс: жас үміттер турнирі",
+    "ru": "Бокс: турнир молодых"
+   },
+   "category": "FIGHT",
+   "city": {
+    "kk": "Алматы",
+    "ru": "Алматы"
+   },
+   "venue": {
+    "kk": "«Алматы Арена»",
+    "ru": "«Алматы Арена»"
+   },
+   "inDays": 17,
+   "time": "17:00",
+   "minutes": 240,
+   "price": 1500,
+   "tags": [
+    "league"
+   ],
+   "about": {
+    "kk": "Жартылай финал және финал жекпе-жектері.",
+    "ru": "Полуфинальные и финальные бои."
+   },
+   "lat": 43.26306,
+   "lng": 76.81778,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ice_Palace_%22Almaty_Arena%22.jpg?width=960",
+   "imageCredit": "МаратД, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:Ice_Palace_%22Almaty_Arena%22.jpg"
+  },
+  {
+   "id": 23,
+   "title": {
+    "kk": "Комедия кеші: «Айман — Шолпан»",
+    "ru": "Вечер комедии: «Айман — Шолпан»"
+   },
+   "category": "THEATRE",
+   "city": {
+    "kk": "Алматы",
+    "ru": "Алматы"
+   },
+   "venue": {
+    "kk": "М. Әуезов атындағы драма театры",
+    "ru": "Драматический театр имени М. Ауэзова"
+   },
+   "inDays": 19,
+   "time": "19:00",
+   "minutes": 120,
+   "price": 3000,
+   "tags": [
+    "comedy",
+    "drama"
+   ],
+   "about": {
+    "kk": "Мұхтар Әуезовтің музыкалық комедиясы.",
+    "ru": "Музыкальная комедия Мухтара Ауэзова."
+   },
+   "lat": 43.241389,
+   "lng": 76.917778,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alma1095.JPG?width=960",
+   "imageCredit": "Игорь Савин, Public domain",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:Alma1095.JPG"
+  },
+  {
+   "id": 24,
+   "title": {
+    "kk": "Джаз және блюз түні",
+    "ru": "Ночь джаза и блюза"
+   },
+   "category": "CONCERT",
+   "city": {
+    "kk": "Астана",
+    "ru": "Астана"
+   },
+   "venue": {
+    "kk": "«Қазақстан» концерт залы",
+    "ru": "Концертный зал «Казахстан»"
+   },
+   "inDays": 21,
+   "time": "19:00",
+   "minutes": 150,
+   "price": 7000,
+   "tags": [
+    "jazz"
+   ],
+   "about": {
+    "kk": "Екі топ және ашық импровизация.",
+    "ru": "Две группы и открытая импровизация."
+   },
+   "lat": 51.122778,
+   "lng": 71.441667,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD_%D0%A6%D0%9A%D0%97_2011_02.jpg?width=960",
+   "imageCredit": "Мазур Владимир, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD_%D0%A6%D0%9A%D0%97_2011_02.jpg"
+  },
+  {
+   "id": 25,
+   "title": {
+    "kk": "Қысқа метрлі кино фестивалі",
+    "ru": "Фестиваль короткометражного кино"
+   },
+   "category": "FESTIVAL",
+   "city": {
+    "kk": "Алматы",
+    "ru": "Алматы"
+   },
+   "venue": {
+    "kk": "Республика сарайы",
+    "ru": "Дворец Республики"
+   },
+   "inDays": 24,
+   "time": "18:00",
+   "minutes": 180,
+   "price": 1000,
+   "tags": [
+    "cinema",
+    "art"
+   ],
+   "about": {
+    "kk": "Жас режиссерлердің он екі фильмі.",
+    "ru": "Двенадцать фильмов молодых режиссёров."
+   },
+   "lat": 43.24306,
+   "lng": 76.95944,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Palace_of_the_Republic%2C_Almaty_2022.jpg?width=960",
+   "imageCredit": "DS28, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:Palace_of_the_Republic%2C_Almaty_2022.jpg"
+  },
+  {
+   "id": 26,
+   "title": {
+    "kk": "Елорда жартылай марафоны",
+    "ru": "Столичный полумарафон"
+   },
+   "category": "RUN",
+   "city": {
+    "kk": "Астана",
+    "ru": "Астана"
+   },
+   "venue": {
+    "kk": "Нұржол бульвары",
+    "ru": "Бульвар Нуржол"
+   },
+   "inDays": 28,
+   "time": "09:00",
+   "minutes": 240,
+   "price": 5000,
+   "tags": [
+    "outdoor"
+   ],
+   "about": {
+    "kk": "21,1 км және командалық эстафета.",
+    "ru": "21,1 км и командная эстафета."
+   },
+   "lat": 51.128844,
+   "lng": 71.429764,
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Astana-2021-10_-_12.jpg?width=960",
+   "imageCredit": "Vyacheslav Bukharov, CC BY-SA 4.0",
+   "imagePage": "https://commons.wikimedia.org/wiki/File:Astana-2021-10_-_12.jpg"
+  }
+ ]
+}
